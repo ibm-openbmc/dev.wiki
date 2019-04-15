@@ -1,0 +1,62 @@
+# US Squad 2
+
+## Current Members
+* [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead, Iteration Manager)
+* [Susan Jasinski](https://github.com/susantjasinski) (User Experience Designer / Design Project Lead)
+* [Derick Montague](https://github.com/derick-montague) (Design Project Lead / FED)
+* [Nicole Conser](https://github.com/nicoleconser) (Designer Researcher)
+* [Jandra Aranguren](https://github.com/jandraa) (User Experience Designer)
+* [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
+* [Becca Shaw](https://github.com/BeccaBroek) (Front-end Developer) 
+* [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer) 
+
+## Social Contract
+* We use ZenHub to create transparency and track the progress of our work
+* We use a 15 minute time boxed daily scrum to discuss progress towards our sprint goal and most importantly any barriers impeding our progress
+* We share our work weekly with each other to reach alignment and create transparency in the work being completed
+* Communication about a story is documented in the Github issue
+* Any important information discussed outside of the Github issue, e.g. via slack, scrum, or face to face conversation, the story owner will update the Github issue
+* Front-end Developers will allocate an hour a day to code reviews
+* Front-end Developers will review screens designed by community members with the design team to assure design consistency
+
+## Definition of Done
+Our work is considered complete and can be closed when:
+1. A design story has been researched and a valid use case has been defined
+2. A prototype has been created and tested with real users
+3. The prototype has been shared with the OpenBMC community
+4. A Developer has coded the work and presented the finished product to the design team for sign-off
+
+## Design Story Workflow
+### Story Creation
+* Find the GUI and/or Feature Epic the story will be associated with
+* Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `Design` labels)
+* Add the Release Milestone
+* Change the pipeline to `In Plan`
+* Assign the Researcher and UX Designer (if known)
+
+### Story Progress
+* New stories will start either in the `Backlog` or `In Plan` pipeline based on the associated milestone
+  * If the milestone is unknown or requires discussion, it should start in the `New Issue` lane
+* Stories that the designer (Research or UX) is *actively* working on during the sprint will be in the `Current Sprint` lane
+  * Many stories are blocked by the need for feedback. The designer will add the tag `User Feedback Needed` to indicate what is blocking the story from moving forward
+* If a design story has enough information that development can begin, it will be moved to the `In Plan` lane with a tag of `Design Sign-off Needed`
+* When the FED starts working on the story, the FED is added to the assigned field and an estimate is added
+* When the FED work is complete, the story is moved to the `Done` lane waiting until Design has reviewed the completed work
+* The design story will be moved to `Closed` after design sign-off
+
+## phosphor-webui Story Management
+* Stories that are in the `Current Sprint` pipeline will be created in `phosphor-webui` repo
+  * If the story is not ready for community feedback, it will be added to the `Backlog` lane
+  * When the story is ready for community feedback, it will be added to the `Design Review` lane
+* The story should contain:
+  * Use case
+  * InVision prototype link
+  * Any specific information the community needs to understand to provide feedback
+  * The information should be concise and easy to scan and consume
+* The story creator will manage the story, adding and editing any information that a non-maintainer cannot. This information includes:
+  * Tagging
+  * Description updates after story creation
+
+## Blocked Stories
+* A story that cannot move forward should reference the story it is dependent on
+* Any blocker information needed by the team should be added to the story
