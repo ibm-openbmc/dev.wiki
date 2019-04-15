@@ -44,7 +44,11 @@ Our work is considered complete and can be closed when:
 * When the FED work is complete, the story is moved to the `Done` lane waiting until Design has reviewed the completed work
 * The design story will be moved to `Closed` after design sign-off
 
-## phosphor-webui Story Management
+### Blocked Stories
+* A story that cannot move forward should reference the story it is dependent on
+* Any blocker information needed by the team should be added to the story
+
+## phosphor-webui Story Workflow
 * Stories that are in the `Current Sprint` pipeline will be created in `phosphor-webui` repo
   * If the story is not ready for community feedback, it will be added to the `Backlog` lane
   * When the story is ready for community feedback, it will be added to the `Design Review` lane
@@ -56,7 +60,3 @@ Our work is considered complete and can be closed when:
 * The story creator will manage the story, adding and editing any information that a non-maintainer cannot. This information includes:
   * Tagging
   * Description updates after story creation
-
-## Blocked Stories
-* A story that cannot move forward should reference the story it is dependent on
-* Any blocker information needed by the team should be added to the story
