@@ -1,6 +1,6 @@
 # US Squad 2
 
-## Current Members
+## Team Members
 * [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead, Iteration Manager)
 * [Susan Jasinski](https://github.com/susantjasinski) (User Experience Designer / Design Project Lead)
 * [Derick Montague](https://github.com/derick-montague) (Design Project Lead / FED)
