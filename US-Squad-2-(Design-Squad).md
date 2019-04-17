@@ -10,6 +10,11 @@
 * [Becca Shaw](https://github.com/BeccaBroek) (Front-end Developer) 
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer) 
 
+## Expertise
+* Design Research
+* User Experience Design
+* GUI Front-end
+
 ## Social Contract
 * We use ZenHub to create transparency and track the progress of our work
 * We use a 15 minute time boxed daily scrum to discuss progress towards our sprint goal and most importantly any barriers impeding our progress
