@@ -54,9 +54,10 @@ Our work is considered complete and can be closed when:
 * Any blocker information needed by the team should be added to the story
 
 ## phosphor-webui Story Workflow
-* Stories that are in the `Current Sprint` pipeline will be created in `phosphor-webui` repo
+* Stories that are in the `ibm-openbmc` `Current Sprint` pipeline will be created in `phosphor-webui` repo:
   * If the story is not ready for community feedback, it will be added to the `Backlog` lane
   * When the story is ready for community feedback, it will be added to the `Design Review` lane
+  * Design stories will not be added to the `phosphor-webui` `Current Sprint` pipeline since they are tracked in `ibm-openbmc`. The goal of having the design story in `phosphor-webui` is to create transparency into the community on what we are working on and would like feedback on when ready.
 * The story should contain:
   * Use case
   * InVision prototype link
