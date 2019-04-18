@@ -2,13 +2,13 @@
 
 ## Team Members
 * [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead, Iteration Manager)
-* [Susan Jasinski](https://github.com/susantjasinski) (User Experience Designer / Design Project Lead)
 * [Derick Montague](https://github.com/derick-montague) (Design Project Lead / FED)
 * [Nicole Conser](https://github.com/nicoleconser) (Designer Researcher)
 * [Jandra Aranguren](https://github.com/jandraa) (User Experience Designer)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
-* [Becca Shaw](https://github.com/BeccaBroek) (Front-end Developer) 
-* [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer) 
+* [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
+* [Yoshie ](https://github.com/yoshiemuranaka) (Front-end Developer) 
+* Mira Murali (Front-end Developer) 
 
 ## Expertise
 * Design Research
