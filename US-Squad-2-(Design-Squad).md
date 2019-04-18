@@ -7,7 +7,7 @@
 * [Jandra Aranguren](https://github.com/jandraa) (User Experience Designer)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
-* [Yoshie ](https://github.com/yoshiemuranaka) (Front-end Developer) 
+* [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
 * Mira Murali (Front-end Developer) 
 
 ## Expertise
