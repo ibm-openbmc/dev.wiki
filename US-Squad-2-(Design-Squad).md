@@ -24,22 +24,22 @@
 * Front-end Developers will allocate an hour a day to code reviews
 * Front-end Developers will review screens designed by community members with the design team to assure design consistency
 
-## Definition of Done
+### Definition of Done
 Our work is considered complete and can be closed when:
 1. A design story has been researched and a valid use case has been defined
 2. A prototype has been created and tested with real users
 3. The prototype has been shared with the OpenBMC community
 4. A Developer has coded the work and presented the finished product to the design team for sign-off
 
-## Design Story Workflow
-### Story Creation
+### Design Story Workflow
+#### Story Creation
 * Find the GUI and/or Feature Epic the story will be associated with
 * Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `Design` labels)
 * Add the Release Milestone
 * Change the pipeline to `In Plan`
 * Assign the Researcher and UX Designer (if known)
 
-### Story Progress
+#### Story Progress
 * New stories will start either in the `Backlog` or `In Plan` pipeline based on the associated milestone
   * If the milestone is unknown or requires discussion, it should start in the `New Issue` lane
 * Stories that the designer (Research or UX) is *actively* working on during the sprint will be in the `Current Sprint` lane
@@ -49,11 +49,11 @@ Our work is considered complete and can be closed when:
 * When the FED work is complete, the story is moved to the `Done` lane waiting until Design has reviewed the completed work
 * The design story will be moved to `Closed` after design sign-off
 
-### Blocked Stories
+#### Blocked Stories
 * A story that cannot move forward should reference the story it is dependent on
 * Any blocker information needed by the team should be added to the story
 
-## phosphor-webui Story Workflow
+### phosphor-webui Story Workflow
 * Stories that are in the `ibm-openbmc` `Current Sprint` pipeline will be created in `phosphor-webui` repo:
   * If the story is not ready for community feedback, it will be added to the `Backlog` lane
   * When the story is ready for community feedback, it will be added to the `Design Review` lane
