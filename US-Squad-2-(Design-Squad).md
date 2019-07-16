@@ -13,7 +13,7 @@
 ## Expertise
 * Design Research
 * User Experience Design
-* GUI Front-end
+* Front End Development
 
 ## Social Contract
 * We use ZenHub to create transparency and track the progress of our work
