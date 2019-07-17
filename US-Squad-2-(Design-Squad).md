@@ -28,18 +28,16 @@
 #### Story Creation
 * Find the GUI and/or Feature Epic the story will be associated with
 * Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `UI Design` labels)
+  * If the story is a UI development story, the `UI Design` tag should be replaced with the `UI FED` tag
 * Add the Release Milestone
 * Change the pipeline to `In Plan`
+    * If the milestone is unknown or requires discussion, it should start in the `New` pipeline to be discussed during a future Sprint Planning session.
 * Assign the Researcher and UX Designer (if known)
 
 #### Story Progress
-* New stories will start in the `In Plan` pipeline with the tag `GUI`
-  * If the milestone is unknown or requires discussion, it should start in the `New` pipeline to be discussed during a future Sprint Planning session.
-  * UX Design stories need the `UX Design` tag
-  * UI Development stories need the `UX FED` tag
-* Stories being *actively* worked on will be in the `Current Sprint` pipeline
-* Stories that were pulled in to the current sprint during sprint planning, but are not yet **in progress** should remain in the `Sprint +1` pipeline until they are actively being worked on.
-* If a design story has enough information that client-side development can begin, it will be closed and a new story will be created (if it doesn't already exist) with the tags `UI FED` and `Design Sign-off Needed` and moved to the `In Plan` for the next Sprint Planning session.
+* Stories that were pulled in to the current sprint during sprint planning, but are not yet **in progress** should live in the `Sprint +1` pipeline until they are actively being worked on.
+* Stories being *actively* worked on will live in the `Current Sprint` pipeline
+* If a `UI Design` story has enough information that UI development can begin, it will be closed and a new story will be created (if it doesn't already exist) with the tags `UI FED` and `Design Sign-off Needed` and moved to the `In Plan` pipeline for the next Sprint Planning session.
 * When the FED work is complete, the story is moved to the `Under Review` pipeline waiting until Design has reviewed the completed work and the story has passed a code review.
 * The design story will be moved to `Closed` following the code review and design sign-off
 
