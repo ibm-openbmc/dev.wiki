@@ -19,14 +19,16 @@
 
 * We share our work bi-weekly in the middle of the sprint with each other to reach alignment and create transparency in the work being completed.
 
+* We will have weekly research synthesis meetings that all team members will attend.
+
 * Github stories will have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies.
   * Any information defined above that is created or determined through communication in other methods, e.g. slack, email, sametime, will should be added to the Github issue
 
 * Code reviews are discussed first in the daily scrum (stand up) and developers will volunteer for a review and commit to a timeline for when it should be completed.
 
-* Front End Developers are responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
+* Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
 
-* Front End Developers will review screens designed by community members with the design team to assure design consistency.
+* Front End Developers will will help designer team members to access screens designed by community members to assure design consistency.
 
 ### Definition of Done
 Our work is considered complete and can be closed when:
