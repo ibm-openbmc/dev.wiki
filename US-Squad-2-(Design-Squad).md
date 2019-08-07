@@ -28,6 +28,18 @@
 
 * Front End Developers will review screens designed by community members with the design team to assure design consistency.
 
+### Definition of Done
+Our work is considered complete and can be closed when:
+1. A design story has been researched and a valid use case has been defined
+
+2. A prototype has been created and tested with real users and subject matter experts
+
+3. The prototype has been shared with the OpenBMC community
+
+4. A developer has coded the work and presented the finished product to the design team for sign-off
+
+5. The code has been reviewed and merged to either the downstream or upstream branch
+
 ### Design Story Workflow
 #### Story Creation
 * Find the GUI and/or Feature Epic the story will be associated with
@@ -48,12 +60,14 @@
 #### Blocked Stories
 * A story that cannot move forward should reference the story it is dependent on
 * Any blocker information needed by the team should be added to the story
-* We will add the tag `User Feedback Needed` to indicate what is blocking the story from moving forward
+* We will add the tag `User Feedback Needed` to indicate when user feedback is blocking a story from moving forward
 
 ### phosphor-webui Story Workflow
-* Stories that are in the `ibm-openbmc` `Current Sprint` pipeline will be created in `phosphor-webui` repo:
-  * When the story is ready for community feedback It will be added to the `Design Review` lane by a Repo maintainer. The designer should make that request after creating the story.
-  * Design stories will not be added to the `phosphor-webui` repo if they do not require design feedback from the community. The goal of having the design story in `phosphor-webui` is to create transparency around IBM's design work and changes to the user interface.
+* Design stories that are in the `ibm-openbmc` `Current Sprint` pipeline will:
+  * Be created in `phosphor-webui` repo when the story is read for community feedback
+  * Be added to the `Design Review` lane by a Repo maintainer. The designer should make that request after creating the story.
+  * Not be added to the `phosphor-webui` repo if they do not require design feedback from the community. The goal of having the design story in `phosphor-webui` is to create transparency around IBM's design work and changes to the user interface.
+
 * The story should contain:
   * Use case
   * InVision prototype link
@@ -62,10 +76,3 @@
 * The story creator will manage the story, adding and editing any information that a non-maintainer cannot. This information includes:
   * Tagging
   * Description updates after story creation
-
-### Definition of Done
-Our work is considered complete and can be closed when:
-1. A design story has been researched and a valid use case has been defined
-2. A prototype has been created and tested with real users and subject matter experts
-3. The prototype has been shared with the OpenBMC community
-4. A developer has coded the work and presented the finished product to the design team for sign-off
