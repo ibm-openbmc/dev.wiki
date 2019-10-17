@@ -23,13 +23,13 @@
 * We will have weekly research synthesis meetings that all team members will attend.
 
 * Github stories will have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies.
-  * Any information defined above that is created or determined through communication in other methods, e.g. slack, email, sametime, will should be added to the Github issue
+  * Any information defined above that is created or determined through communication in other methods, e.g. slack, email, sametime, should be added to the Github issue
 
 * Code reviews are discussed first in the daily scrum (stand up) and developers will volunteer for a review and commit to a timeline for when it should be completed.
 
 * Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
 
-* Front End Developers will will help designer team members to access screens designed by community members to assure design consistency.
+* Front End Developers will will help design team members access screens designed by community members to assure the UI implementation is consistent with existing patterns.
 
 ## Definition of Done
 Our work is considered complete and can be closed when:
