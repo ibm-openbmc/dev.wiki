@@ -1,8 +1,8 @@
 # US Squad 2
 
 ## Team Members
-* [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead)
-* [Derick Montague](https://github.com/derick-montague) (Design Project Lead)
+* [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead / Software Engineer)
+* [Derick Montague](https://github.com/derick-montague) (Design Project Lead / Front-end Developer)
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Jandra Aranguren](https://github.com/jandraa) (User Experience Designer)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
