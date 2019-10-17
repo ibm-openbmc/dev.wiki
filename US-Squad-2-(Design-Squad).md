@@ -6,7 +6,7 @@
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Jandra Aranguren](https://github.com/jandraa) (User Experience Designer)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
-* [Jen Spatz](https://github.com/jspatz1)(User Experience Designer / Designer Researcher)
+* [Jen Spatz](https://github.com/jspatz1)(User Experience Designer / Design Researcher)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
 * [Mira Murali](https://github.com/miramurali23) (Front-end Developer) 
