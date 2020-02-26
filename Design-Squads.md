@@ -1,14 +1,21 @@
-# US Squad 2
+# Design Squads
 
-## Team Members
-* [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead / Software Engineer)
-* [Derick Montague](https://github.com/derick-montague) (Design Project Lead / Front-end Developer)
+* [Gunnar Mills](https://github.com/gtmills) (Engineering Lead / Software Engineer)
+* [Derick Montague](https://github.com/derick-montague) (Design Lead / Front-end Developer)
+
+## US Squad 
+
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
-* [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
-* [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
+
+## India Squad
+
+* [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
+* [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
+* TBD (Front-end Developer)
+* TBD (Front-end Developer)
 
 ## Expertise
 * Design Research
@@ -63,18 +70,3 @@ Our work is considered complete and can be closed when:
 * A story that cannot move forward should reference the story it is dependent on
 * Any blocker information needed by the team should be added to the story
 * We will add the tag `User Feedback Needed` to indicate when user feedback is blocking a story from moving forward
-
-## phosphor-webui Story Workflow
-* Design stories that are in the `ibm-openbmc` `Current Sprint` pipeline will:
-  * Be created in `phosphor-webui` repo when the story is read for community feedback
-  * Be added to the `Design Review` lane by a Repo maintainer. The designer should make that request after creating the story.
-  * Not be added to the `phosphor-webui` repo if they do not require design feedback from the community. The goal of having the design story in `phosphor-webui` is to create transparency around IBM's design work and changes to the user interface.
-
-* The story should contain:
-  * Use case
-  * InVision prototype link
-  * Any specific information the community needs to understand to provide feedback
-  * The information should be concise and easy to scan and consume
-* The story creator will manage the story, adding and editing any information that a non-maintainer cannot. This information includes:
-  * Tagging
-  * Description updates after story creation
