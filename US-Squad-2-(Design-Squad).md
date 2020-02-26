@@ -4,8 +4,9 @@
 * [Gunnar Mills](https://github.com/gtmills) (Engineering Project Lead / Software Engineer)
 * [Derick Montague](https://github.com/derick-montague) (Design Project Lead / Front-end Developer)
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
-* [Jandra Aranguren](https://github.com/jandraa) (User Experience Designer)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
+* [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
+* [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
 
