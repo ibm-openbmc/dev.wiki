@@ -10,8 +10,8 @@
 
 ## India Squad
 
-* [Parishrut Bhatia](https://github.com/ParishrutB) (Research / User Experience Designer)
-* [Priyanka Pillai](https://github.com/priyanka-pillai97) (Research / User Experience Designer)
+* [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
+* [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * TBD (Front-end Developer)
 * TBD (Front-end Developer)
 
