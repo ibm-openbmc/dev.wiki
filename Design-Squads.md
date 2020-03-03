@@ -22,18 +22,21 @@
 
 ## Social Contract
 
-* We share our work bi-weekly in the middle of the sprint with each other to reach alignment and create transparency in the work being completed.
+1. We share our work bi-weekly in the middle of the sprint with each other to reach alignment and create transparency in the work being completed.
 
-* We will have weekly research synthesis meetings that all team members will attend.
+1. We will have weekly research synthesis meetings that all team members will attend.
 
-* Github stories will have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies.
-  * Any information defined above that is created or determined through communication in other methods, e.g. slack, email, sametime, should be added to the Github issue
+1. Github stories will have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies.
+    - Any information defined above that is created or determined through communication in other methods, e.g. slack, email, SameTime, Invision comments, etc should be added to the Github issue
+    - Any internal slack channels used for communicating about a specific story, should be added to the Github issue.
 
-* Code reviews are discussed first in the daily scrum (stand up) and developers will volunteer for a review and commit to a timeline for when it should be completed.
+1. Code reviews are discussed in the daily scrum so that developers can volunteer for a review and commit to a timeline for when it will be completed.
 
-* Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
+1. Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
 
-* Front End Developers will will help design team members access screens designed by community members to assure the UI implementation is consistent with existing patterns.
+1. When a developer from outside of IBM has requested a change to the community agreed upon design, the front-end developers will set up time to review the changes with the UX designers to assure the UI implementation is consistent with existing/agreed upon patterns.
+
+1. The primary way to communicate design changes with the community is through the email list. Any information that is relevant to the story should be added to the Github story, (see item #3 above). An alternative is to add a link to the email list archive.
 
 ## Definition of Done
 Our work is considered complete and can be closed when:
