@@ -52,12 +52,12 @@ Our work is considered complete and can be closed when:
 
 ## Design Story Workflow
 ### Story Creation
-* Find the GUI and/or Feature Epic the story will be associated with
-* Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `UI Design` labels)
-  * If the story is a UI development story, use the `New FED story` template
-* Add the Release Milestone
-* Change the pipeline to `In Plan`
-    * If the milestone is unknown or requires discussion, it should start in the `New` pipeline to be discussed during a future Sprint Planning session.
+1. Find the GUI and/or Feature Epic the story will be associated with
+1. Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `UI Design` labels)
+    - If the story is a UI development story, use the `New FED story` template
+1. Add the Release Milestone
+1. Change the pipeline to `In Plan`
+    - If the milestone is unknown or requires discussion, it should start in the `New` pipeline to be discussed during a future Sprint Planning session.
 
 ### Story Progress
 1. Stories that were pulled in to the current sprint during sprint planning, but are not yet **in progress** should live in the `Sprint +1` pipeline until they are actively being worked on.
