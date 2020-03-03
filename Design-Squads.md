@@ -54,18 +54,18 @@ Our work is considered complete and can be closed when:
 ### Story Creation
 * Find the GUI and/or Feature Epic the story will be associated with
 * Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `UI Design` labels)
-  * If the story is a UI development story, the `UI Design` tag should be replaced with the `UI FED` tag
+  * If the story is a UI development story, use the `New FED story` template
 * Add the Release Milestone
 * Change the pipeline to `In Plan`
     * If the milestone is unknown or requires discussion, it should start in the `New` pipeline to be discussed during a future Sprint Planning session.
-* Assign the Researcher and UX Designer (if known)
 
 ### Story Progress
-* Stories that were pulled in to the current sprint during sprint planning, but are not yet **in progress** should live in the `Sprint +1` pipeline until they are actively being worked on.
-* Stories being *actively* worked on will live in the `Current Sprint` pipeline
-* If a `UI Design` story has enough information that UI development can begin, it will be closed and a new story will be created (if it doesn't already exist) with the tags `UI FED` and `Design Sign-off Needed` and moved to the `In Plan` pipeline for the next Sprint Planning session.
-* When the FED work is complete, the story is moved to the `Under Review` pipeline waiting until Design has reviewed the completed work and the story has passed a code review.
-* The design story will be moved to `Closed` following the code review and design sign-off
+1. Stories that were pulled in to the current sprint during sprint planning, but are not yet **in progress** should live in the `Sprint +1` pipeline until they are actively being worked on.
+1. Stories being *actively* worked on will live in the `Current Sprint` pipeline
+1.  If a `UI Design` story has enough information that UI development can begin, it will be closed and a new story will be created (if it doesn't already exist) with the tags `UI FED` and `Design Sign-off Needed` and moved to the `In Plan` pipeline for the next Sprint Planning session.
+1. When the Design story is being reviewed or awaiting feedback from users, the story is moved to the `Under Review` pipeline until the feedback has been received.
+1. When a FED story has a pending Gerrit review, the story is moved to the `Under Review` pipeline until Design has reviewed the screens and the story has passed a code review.
+1. Stories are closed when all requirements have been met and sign-off has been received by stakeholders
 
 ### Blocked Stories
 * A story that cannot move forward should reference the story it is dependent on
