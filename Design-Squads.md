@@ -79,7 +79,7 @@ All the features that were worked in a release will be in the same  project fold
 We will have the final iteration that developers will work on in the top sections 
 
 ### Version history 
-We will maintain iteration histories in archive section which could be found in the bottom part of the project. The resining behind this is to prevent confusion while browsing screens using arrow keys. 
+We will maintain iteration histories in archive section which could be found in the bottom part of the project. The reasoning behind this is to prevent confusion while browsing screens using arrow keys. 
 
 ### Naming policy 
 We can name the project based on the release name 
