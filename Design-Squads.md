@@ -71,3 +71,22 @@ Our work is considered complete and can be closed when:
 * A story that cannot move forward should reference the story it is dependent on
 * Any blocker information needed by the team should be added to the story
 * We will add the tag `User Feedback Needed` to indicate when user feedback is blocking a story from moving forward
+
+## Invision workflow 
+All the features that were worked in a release will be in the same  project folder. This project folder will include final prototype and all other irritations. 
+
+### Final work 
+We will have the final iteration that developers will work on in the top sections 
+
+### Version history 
+We will maintain iteration histories in archive section which could be found in the bottom part of the project. The resining behind this is to prevent confusion while browsing screens using arrow keys. 
+
+### Naming policy 
+We can name the project based on the release name 
+The section in a project can be named based on a feature
+A screen can be named as SequenceNumber-FeatureName-IterationNumber. For example “04-date-and-time-02” means this screen is the 4th sequence of the date and time feature of 2nd iteration 
+
+### Comments and feedback
+We will track comments and feedback in related GitHub stories. Any comments left in invasion would be moved in the GitHub story. 
+
+
