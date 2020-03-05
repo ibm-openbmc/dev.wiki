@@ -12,7 +12,7 @@
 
 * [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
-* Sukanya Pandey (Front-end Developer)
+* [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * TBD (Front-end Developer)
 
 ## Expertise
