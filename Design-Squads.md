@@ -73,20 +73,28 @@ Our work is considered complete and can be closed when:
 * We will add the tag `User Feedback Needed` to indicate when user feedback is blocking a story from moving forward
 
 ## Invision workflow 
-All the features that were worked in a release will be in the same  project folder. This project folder will include final prototype and all other irritations. 
+Each release will have a project folder to organize the release features. This folder will include the final design and iteration history.
 
-### Final work 
-We will have the final iteration that developers will work on in the top sections 
+## Feature sections
+There will be a section for the current or final iteration and an archive section for each feature.
 
-### Version history 
-We will maintain iteration histories in archive section which could be found in the bottom part of the project. The reasoning behind this is to prevent confusion while browsing screens using arrow keys. 
+### Current or Final Iteration
+The current or final iteration sections should appear before the archive sections.
 
-### Naming policy 
-We can name the project based on the release name 
-The section in a project can be named based on a feature
-A screen can be named as SequenceNumber-FeatureName-IterationNumber. For example “04-date-and-time-02” means this screen is the 4th sequence of the date and time feature of 2nd iteration 
+### Iteration version history
+To eliminate confusion, we will maintain the iteration history for each feature in an archive section. There should be a clear separation between the current iteration and previous iterations. Organizing the screens into separate feature sections helps to create this separation.
 
-### Comments and feedback
-We will track comments and feedback in related GitHub stories. Any comments left in invasion would be moved in the GitHub story. 
+## Naming policy
+
+### Projects
+Project names will mirror the release name. For example, `Rainier` is the name of our current project.
+Sections
+Section names will mirror the feature name. For example, `Date and Time` is the section name for a feature focused on date and time settings.
+
+### Screens
+The screen naming convention will describe the sequence, feature name, and iteration number. For example, the first screen in the third iteration for a feature titled date and time name would be `01-date-and-time-03`.
+
+## Comments and feedback
+Comments and feedback on the workflows will be in a related Github story. Comments left in Invision that are relevant to the feature design and development should be present in the related Github story.
 
 
