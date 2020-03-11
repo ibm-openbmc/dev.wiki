@@ -75,26 +75,35 @@ Our work is considered complete and can be closed when:
 ## Invision workflow 
 Each release will have a project folder to organize the release features. This folder will include the final design and iteration history.
 
-## Feature sections
+### Feature sections
 There will be a section for the current or final iteration and an archive section for each feature.
 
-### Current or Final Iteration
+#### Current or Final Iteration
 The current or final iteration sections should appear before the archive sections.
 
-### Iteration version history
+#### Iteration version history
 To eliminate confusion, we will maintain the iteration history for each feature in an archive section. There should be a clear separation between the current iteration and previous iterations. Organizing the screens into separate feature sections helps to create this separation.
 
-## Naming policy
+### Naming policy
 
-### Projects
+#### Projects
 Project names will mirror the release name. For example, `Rainier` is the name of our current project.
 Sections
 Section names will mirror the feature name. For example, `Date and Time` is the section name for a feature focused on date and time settings.
 
-### Screens
+#### Screens
 The screen naming convention will describe the sequence, feature name, and iteration number. For example, the first screen in the third iteration for a feature titled date and time name would be `01-date-and-time-03`.
 
-## Comments and feedback
+### Comments and feedback
 Comments and feedback on the workflows will be in a related Github story. Comments left in Invision that are relevant to the feature design and development should be present in the related Github story.
 
+## OpenBMC [webui-vue repo](https://www.github.com/openbmc/webui-vue) design review story
+1. [Create a story](https://github.com/openbmc/webui-vue/issues/new?assignees=&labels=enhancement&template=design-review.md&title=) when the design has a use case and is ready for community feedback
+1. Add the story the the [`Design Review` project](https://github.com/openbmc/webui-vue/projects/1)
+1. Each iteration of the design should be in a new comment and include:
+    - A title with the feature name and iteration number. For example, `Date and Time - Iteration 2`
+    - Any description or information required to help clarify the changes to the community
+    - A screenshot for each screen in the workflow
+1. When the design has been implemented by the front-end developer, add the Github story link to the Gerrit review
+1. The story stays in the `In Progress` column of the `Design Review` project until the story has met our [`Definition of Done`](#definition-of-done).
 
