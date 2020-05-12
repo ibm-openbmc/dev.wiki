@@ -5,6 +5,7 @@
 
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
+* [Ben Bacon](https://github.com/benabacon) (UX / Visual Designer)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
 
@@ -13,7 +14,7 @@
 * [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
-* TBD (Front-end Developer)
+* [Surendra Neware](https://github.com/SurenNeware) (Front-end Developer)
 
 ## Expertise
 * Design Research
