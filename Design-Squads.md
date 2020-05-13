@@ -91,7 +91,9 @@ To eliminate confusion, we will maintain the iteration history for each feature 
 Project names will mirror the release name. For example, `Rainier` is the name of our current project.
 
 #### Sections
-Section names will mirror the feature name. For example, `Date and Time` is the section name for a feature focused on date and time settings.
+Section names will mirror the feature name and the iteration. For example, `Date and Time` is the section name for a feature focused on date and time settings. Each iteration will have its own section. The naming convention for sections is `Feature name` - `Iteration Number`. The first iteration of the Date and Time section would be named:
+
+`Date and Time Settings - Iteration 1`
 
 #### Screens
 The screen naming convention will follow this naming pattern
