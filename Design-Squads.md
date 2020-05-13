@@ -89,7 +89,8 @@ To eliminate confusion, we will maintain the iteration history for each feature 
 
 #### Projects
 Project names will mirror the release name. For example, `Rainier` is the name of our current project.
-Sections
+S
+## Sections
 Section names will mirror the feature name. For example, `Date and Time` is the section name for a feature focused on date and time settings.
 
 #### Screens
