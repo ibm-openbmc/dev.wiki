@@ -83,7 +83,7 @@ There will be a section for the current or final iteration and an archive sectio
 The current or final iteration sections should appear before the archive sections.
 
 #### Iteration version history
-To eliminate confusion, we will maintain the iteration history for each feature in an archive section. There should be a clear separation between the current iteration and previous iterations. Organizing the screens into separate feature sections helps to create this separation.
+To eliminate confusion, we will maintain the iteration history for each feature in an `archive` section. There should be a clear separation between the current iteration and previous iterations. Organizing the screens into separate feature sections helps to create this separation.
 
 ### Naming policy
 
@@ -93,7 +93,14 @@ Sections
 Section names will mirror the feature name. For example, `Date and Time` is the section name for a feature focused on date and time settings.
 
 #### Screens
-The screen naming convention will describe the sequence, feature name, and iteration number. For example, the first screen in the third iteration for a feature titled date and time name would be `01-date-and-time-03`.
+The screen naming convention will follow this naming pattern
+1. `workflow sequence`
+1. `feature name`
+1.  `iteration number`
+
+For example, the first screen in the third iteration for a feature titled date and time name would be named:
+
+`01`-`date-and-time`-`03`.
 
 ### Comments and feedback
 Comments and feedback on the workflows will be in a related Github story. Comments left in Invision that are relevant to the feature design and development should be present in the related Github story.
