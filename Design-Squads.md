@@ -4,7 +4,6 @@
 ## US Squad 
 
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
-* [Ryan Arnell](https://github.com/ryanarnell) (User Experience Designer)
 * [Ben Bacon](https://github.com/benabacon) (UX / Visual Designer)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
@@ -19,6 +18,7 @@
 ## Expertise
 * Design Research
 * User Experience Design
+* Visual Design
 * Front-end Development
 
 ## Social Contract
