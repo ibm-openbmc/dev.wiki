@@ -1,5 +1,5 @@
 * [Gunnar Mills](https://github.com/gtmills) (Engineering Lead / Software Engineer)
-* [Derick Montague](https://github.com/derick-montague) (Design Lead / Front-end Developer)
+* [Derick Montague](https://github.com/derick-montague) (Design & FED Lead / Front-end Developer)
 
 ## US Squad 
 
