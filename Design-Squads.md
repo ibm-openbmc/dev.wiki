@@ -86,12 +86,6 @@ A story that cannot move forward will:
 - Have a`Blocked` label
 - Contain relevant information about why the story is blocked
 
-### Blocked Stories
-A story that cannot move forward will:
-- Be associated the blocked story in ZenHub
-- Have a`Blocked` label
-- Contain relevant information about why the story is blocked
-
 ## Invision workflow 
 WIP
 
