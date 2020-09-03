@@ -66,49 +66,38 @@ Our work is considered complete and can be closed when:
 1. The code has been reviewed and merged to either the downstream or upstream branch
 
 ## Design Story Workflow
-### Story Creation
-1. Find the GUI and/or Feature Epic the story will be associated with
-1. Create a new story using the `New Design Story` template (using the template will create the story with the `GUI` and `UI Design` labels)
-    - If the story is a UI development story, use the `New FED story` template
-1. Add the Release Milestone
-1. Change the pipeline to `In Plan`
-    - If the milestone is unknown or requires discussion, it should start in the `New` pipeline to be discussed during a future Sprint Planning session.
 
 ### Story Progress
-1. Stories that were pulled in to the current sprint during sprint planning, but are not yet **in progress** should live in the `Sprint +1` pipeline until they are actively being worked on.
-1. Stories being *actively* worked on will live in the `Current Sprint` pipeline
-1.  If a `UI Design` story has enough information that UI development can begin, it will be closed and a new story will be created (if it doesn't already exist) with the tags `UI FED` and `Design Sign-off Needed` and moved to the `In Plan` pipeline for the next Sprint Planning session.
-1. When the Design story is being reviewed or awaiting feedback from users, the story is moved to the `Under Review` pipeline until the feedback has been received.
-1. When a FED story has a pending Gerrit review, the story is moved to the `Under Review` pipeline until Design has reviewed the screens and the story has passed a code review.
-1. Stories are closed when all requirements have been met and sign-off has been received by stakeholders
+1. Stories will be assigned and moved to the `Sprint +1` pipeline during bi-weekly sprint planning
+    - Unassigned stories in Sprint +1 can be picked up by any team member if they have completed their sprint commitment
+
+1. Stories will be added to the `Current Sprint` pipeline when the story is being actively worked and discussed at the daily scrum
+
+1. When a `UI Research` or `UI Design` story is complete, it will be added to the `Under Review' pipeline until the stories for the next phase are created. Once that story has been created, the design story will be closed.
+
+1. `FED` stories are added to the `Under Review` pipeline when:
+    - The Gerrit review has been created
+    - The `Resolved by <link to review>` has been added to the GitHub story
+    - Reviewers have been assigned to the Gerrit review
 
 ### Blocked Stories
-* A story that cannot move forward should reference the story it is dependent on
-* Any blocker information needed by the team should be added to the story
-* We will add the tag `User Feedback Needed` to indicate when user feedback is blocking a story from moving forward
+A story that cannot move forward will:
+- Be associated the blocked story in ZenHub
+- Have a`Blocked` label
+- Contain relevant information about why the story is blocked
+
+### Blocked Stories
+A story that cannot move forward will:
+- Be associated the blocked story in ZenHub
+- Have a`Blocked` label
+- Contain relevant information about why the story is blocked
 
 ## Invision workflow 
 WIP
 
-
-#### Iteration version history
-WIP
-
-### Naming policy
-
-#### Projects
-Project names will mirror the release name. For example, `Rainier` is the name of our current project.
-
-#### Sections
-WIP
-
-
-#### Screens
-The screen naming convention will follow this naming pattern
-WIP
-
 ### Comments and feedback
-Comments and feedback on the workflows will be in a related GitHub story. Comments left in Invision that are relevant to the feature design and development efforts will be added to the related GitHub story.
+- Comments and feedback on the workflows should be added to the GitHub story
+- Invision comments will be added to the GitHub story if they have a historical value avoiding any unnecessary data entry
 
 ## OpenBMC [webui-vue repo](https://www.github.com/openbmc/webui-vue) design review story
 1. [Create a story](https://github.com/openbmc/webui-vue/issues/new?assignees=&labels=enhancement&template=design-review.md&title=) when the design has a use case and is ready for community feedback
