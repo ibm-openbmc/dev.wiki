@@ -36,7 +36,7 @@
     - Post any topic that woud be relevant to the larger team
     - Limit use of private team slack channel to design team only focused conversations
 
-1. We will use GitHub at the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a GUI feature
+1. We will use GitHub as the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a GUI feature
     - Internal conversation in Slack channels will be added with a short description and a link to the thread
     - Intellectual property or proprietary information will be added to a Box note, which we will provide a link to in the GitHub story, along with a short description
     - Stories need to have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies
