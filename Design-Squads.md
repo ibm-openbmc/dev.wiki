@@ -4,7 +4,6 @@
 ## US Squad 
 
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
-* [Ben Bacon](https://github.com/benabacon) (UX / Visual Designer) _until end of Sprint 2020-18_
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
 
