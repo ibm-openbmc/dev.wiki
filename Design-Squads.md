@@ -17,7 +17,6 @@
 ## Expertise
 * Design Research
 * User Experience Design
-* Visual Design
 * Front-end Development
 
 ## Social Contract
