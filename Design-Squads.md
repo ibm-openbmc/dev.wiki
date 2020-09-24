@@ -52,6 +52,15 @@
 
 1. We will show our work for design sign-off during the weekly playback once our story has is ready for review and moved to the under review pipeline.
 
+### Scrum Owners
+| Sprint  | Scrum Owner  |
+|---------|--------------|
+| 2020-20  | Parishrut  |
+| 2020-21  | Surendra  | 
+| 2020-22  | TBD  |
+| 2020-23  | TBD  |
+| 2020-24  | TBD  |
+
 ## Definition of Done
 Our work is considered complete and can be closed when:
 
@@ -102,4 +111,3 @@ WIP
     - A screenshot for each screen in the workflow
 1. When the design has been implemented by the front-end developer, add the GitHub story link to the Gerrit review
 1. The story stays in the `In Progress` column of the `Design Review` project until the story has met our [`Definition of Done`](#definition-of-done).
-
