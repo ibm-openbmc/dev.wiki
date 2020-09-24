@@ -59,7 +59,7 @@
 | 2020-21  | Surendra  | 
 | 2020-22  | TBD  |
 | 2020-23  | TBD  |
-| 2020-24  | TBD  |
+| 2020-24  | Dixsie  |
 
 ## Definition of Done
 Our work is considered complete and can be closed when:
