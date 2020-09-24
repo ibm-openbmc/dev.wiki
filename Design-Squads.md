@@ -41,6 +41,8 @@
 
 1. The primary way to communicate design changes with the community is through the email list. Any information that is relevant to the story should be added to the GitHub story, (see item #4 above).
 
+1. Scrum will be run by a different team member rotating on a sprint to sprint basis
+
 ### Front-end Developers (FEDs)
 1. We will dedicate time daily to the code review needs of their scrum team as well as to the community in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
 
