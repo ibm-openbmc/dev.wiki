@@ -52,14 +52,17 @@
 
 1. We will show our work for design sign-off during the weekly playback once our story has is ready for review and moved to the under review pipeline.
 
-### Scrum Owners
-| Sprint  | Scrum Owner  |
-|---------|--------------|
-| 2020-20  | Parishrut  |
-| 2020-21  | Surendra  | 
-| 2020-22  | TBD  |
-| 2020-23  | TBD  |
-| 2020-24  | Dixsie  |
+### Scrum Owners 2020 - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
+
+| Sprint  | Scrum Owner  | Date |
+|---------|--------------|------|
+| 2020-20  | Parishrut  | 9/30 - 10/06 |
+| 2020-21  | Surendra  | 10/07 - 10/20 |
+| 2020-22  | TBD  | 10/21 - 11/03 |
+| 2020-23  | TBD  | 11/04 - 11/17 |
+| 2020-24  | Dixsie  | 11/18 - 12/01 |
+| 2020-25  | TBD  | 12/02 - 12/15 |
+| 2020-26  | TBD  | 12/16 - 12/29 |
 
 ## Definition of Done
 Our work is considered complete and can be closed when:
