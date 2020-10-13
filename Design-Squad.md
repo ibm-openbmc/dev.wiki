@@ -1,14 +1,8 @@
 * [Gunnar Mills](https://github.com/gtmills) (Engineering Lead / Software Engineer)
 * [Derick Montague](https://github.com/derick-montague) (Design & FED Lead / Front-end Developer)
-
-## US Squad 
-
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
-
-## India Squad
-
 * [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
@@ -28,11 +22,19 @@
     |---------|--------------|------|
     | ~~2020-20~~  | Parishrut  | 9/30 - 10/06 |
     | 2020-21  | Surendra  | 10/07 - 10/20 |
-    | 2020-22  | TBD  | 10/21 - 11/03 |
+    | 2020-22  | Derick  | 10/21 - 11/03 |
     | 2020-23  | Yoshie  | 11/04 - 11/17 |
     | 2020-24  | Dixsie  | 11/18 - 12/01 |
     | 2020-25  | Nicole  | 12/02 - 12/15 |
-    | 2020-26  | TBD  | 12/16 - 12/29 |
+    | 2020-26  | Sukanya  | 12/16 - 12/29 |
+
+1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end, and will include three meetings. The separate meetings for designers and front-end developers will rotate every other sprint.
+
+    | Duration| Who | Description |
+    |---------|-----|-------------|
+    | 30 minutes | Entire Team | Review current sprint item |
+    | 45 minutes | Designers | Review prioritized design stories for next sprint |
+    | 45 minutes | Front-end Developers | Review prioritized development stories for next sprint |
 
 1. We have a casual design team playback every week to reach alignment and create transparency in the work being completed.
 
