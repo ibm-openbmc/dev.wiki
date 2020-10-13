@@ -22,16 +22,23 @@
 ## Social Contract
 
 ### General Team
+1. We work in two week sprints and scrum will be run by a different team member rotating on a sprint to sprint basis - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
+
+    | Sprint  | Scrum Owner  | Date |
+    |---------|--------------|------|
+    | ~~2020-20~~  | Parishrut  | 9/30 - 10/06 |
+    | 2020-21  | Surendra  | 10/07 - 10/20 |
+    | 2020-22  | TBD  | 10/21 - 11/03 |
+    | 2020-23  | Yoshie  | 11/04 - 11/17 |
+    | 2020-24  | Dixsie  | 11/18 - 12/01 |
+    | 2020-25  | Nicole  | 12/02 - 12/15 |
+    | 2020-26  | TBD  | 12/16 - 12/29 |
 
 1. We have a casual design team playback every week to reach alignment and create transparency in the work being completed.
 
-1. No visual - No meeting
-    - Need a visual to test with users or we don't schedule the session
-    - Always have an ugly wire or visual to easily convey complex problems or solutions
-
 1. We will use open Slack channels that contain more team members when discussing or asking questions about the GUI to provide transparency into the GUI work to the broader team
     - Post new story kick-off announcements
-    - Post any topic that woud be relevant to the larger team
+    - Post any topic that would be relevant to the larger team
     - Limit use of private team slack channel to design team only focused conversations
 
 1. We will use GitHub as the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a GUI feature
@@ -39,9 +46,15 @@
     - Intellectual property or proprietary information will be added to a Box note, which we will provide a link to in the GitHub story, along with a short description
     - Stories need to have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies
 
-1. The primary way to communicate design changes with the community is through the email list. Any information that is relevant to the story should be added to the GitHub story, (see item #4 above).
+### Designers
 
-1. Scrum will be run by a different team member rotating on a sprint to sprint basis
+1. No visual - No meeting
+    - Need a visual to test with users or we don't schedule the session
+    - Always have an ugly wire or visual to easily convey complex problems or solutions
+
+1. The primary way to communicate design changes with the community is through the email list. Any information that is relevant to the story should be added to the GitHub story.
+
+
 
 ### Front-end Developers (FEDs)
 1. We will dedicate time daily to the code review needs of their scrum team as well as to the community in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
@@ -54,17 +67,6 @@
 
 1. We will show our work for design sign-off during the weekly playback once our story has is ready for review and moved to the under review pipeline.
 
-### Scrum Owners 2020 - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
-
-| Sprint  | Scrum Owner  | Date |
-|---------|--------------|------|
-| ~~2020-20~~  | Parishrut  | 9/30 - 10/06 |
-| 2020-21  | Surendra  | 10/07 - 10/20 |
-| 2020-22  | TBD  | 10/21 - 11/03 |
-| 2020-23  | Yoshie  | 11/04 - 11/17 |
-| 2020-24  | Dixsie  | 11/18 - 12/01 |
-| 2020-25  | Nicole  | 12/02 - 12/15 |
-| 2020-26  | TBD  | 12/16 - 12/29 |
 
 ## Definition of Done
 Our work is considered complete and can be closed when:
