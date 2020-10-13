@@ -46,6 +46,8 @@
 ### Front-end Developers (FEDs)
 1. We will dedicate time daily to the code review needs of their scrum team as well as to the community in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
 
+1. We will acknowledge all comments in a code review either by responding or using the `ack` or `done` checkbox to let the reviewers know the comment was considered or acted upon. 
+
 1. Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
 
 1. When a developer from outside of IBM has requested a change to the community agreed upon design, the we will set up time to review the changes with the UX designers during the weekly casual playback to assure the UI implementation is consistent with existing/agreed upon patterns.
