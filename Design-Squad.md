@@ -104,8 +104,21 @@ A story that cannot move forward will:
 - Have a`Blocked` label
 - Contain relevant information about why the story is blocked
 
-## Invision workflow 
-WIP
+## Invision workflow
+### Style Guide
+For documentation purposes, as FEDs implement updates to the BS library, they consult these screens using the Inspect feature to fulfill design updates to the products library of component
+
+### Usability Testing
+For testing purposes. All screens being user-tested should be added to this project so that the research team has a designated project to find each flow they are helping test. Each flow is broken out into a "section" populated with low-to-mid-fidelity screens.
+
+### Release
+This is for hand-off, final flows, and documentation purposes organized by features as "sections". All flows in this project are considered code-ready and high-fidelity. This is the standard the FED's will try to develop to, so try to cover all instances a user might see in this project.
+
+### Concepts & Backlog
+For storing future functionality and new ideas to explore or test at a later date.
+Personal Scratchpad (Optional) - Use this for any quick ideas and anything you want to share and keep track of more than just a screenshot.
+
+Details for each section can be found in the [Invision usage box note](https://ibm.box.com/s/8e575omkvlao2z4em0sqem7zlnpiysjg) 
 
 ### Comments and feedback
 - Comments and feedback on the workflows should be added to the GitHub story
