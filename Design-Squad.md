@@ -105,6 +105,8 @@ A story that cannot move forward will:
 - Contain relevant information about why the story is blocked
 
 ## Invision workflow
+Details for each section can be found in the [Invision usage box note](https://ibm.box.com/s/8e575omkvlao2z4em0sqem7zlnpiysjg) 
+
 ### Style Guide
 For documentation purposes, as FEDs implement updates to the BS library, they consult these screens using the Inspect feature to fulfill design updates to the products library of component
 
@@ -117,8 +119,6 @@ This is for hand-off, final flows, and documentation purposes organized by featu
 ### Concepts & Backlog
 For storing future functionality and new ideas to explore or test at a later date.
 Personal Scratchpad (Optional) - Use this for any quick ideas and anything you want to share and keep track of more than just a screenshot.
-
-Details for each section can be found in the [Invision usage box note](https://ibm.box.com/s/8e575omkvlao2z4em0sqem7zlnpiysjg) 
 
 ### Comments and feedback
 - Comments and feedback on the workflows should be added to the GitHub story
