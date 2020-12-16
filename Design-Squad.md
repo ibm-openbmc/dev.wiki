@@ -25,7 +25,7 @@
     | ~~2020-22~~  | ~~Derick~~  | ~~10/21 - 11/03~~ |
     | ~~2020-23~~  | ~~Yoshie~~  | ~~11/04 - 11/17~~ |
     | ~~2020-24~~  | ~~Dixsie~~  | ~~11/18 - 12/01~~ |
-    | 2020-25  | Nicole  | 12/02 - 12/15 |
+    | ~~2020-25~~  | Nicole  | ~~12/02 - 12/15~~ |
     | 2020-26  | Sukanya  | 12/16 - 12/29 |
 
 1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end, and will include three meetings. The separate meetings for designers and front-end developers will rotate every other sprint.
