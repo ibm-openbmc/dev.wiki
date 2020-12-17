@@ -25,16 +25,10 @@
     | ~~2020-22~~  | ~~Derick~~  | ~~10/21 - 11/03~~ |
     | ~~2020-23~~  | ~~Yoshie~~  | ~~11/04 - 11/17~~ |
     | ~~2020-24~~  | ~~Dixsie~~  | ~~11/18 - 12/01~~ |
-    | ~~2020-25~~  | Nicole  | ~~12/02 - 12/15~~ |
+    | ~~2020-25~~  | ~~Nicole~~  | ~~12/02 - 12/15~~ |
     | 2020-26  | Sukanya  | 12/16 - 12/29 |
 
-1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end, and will include three meetings. The separate meetings for designers and front-end developers will rotate every other sprint.
-
-    | Duration| Who | Description |
-    |---------|-----|-------------|
-    | 30 minutes | Entire Team | Review current sprint item |
-    | 45 minutes | Designers | Review prioritized design stories for next sprint |
-    | 45 minutes | Front-end Developers | Review prioritized development stories for next sprint |
+1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end.
 
 1. We have a casual design team playback every week to reach alignment and create transparency in the work being completed.
 
@@ -54,8 +48,7 @@
     - Need a visual to test with users or we don't schedule the session
     - Always have an ugly wire or visual to easily convey complex problems or solutions
 
-1. The primary way to communicate design changes with the community is through the email list. Any information that is relevant to the story should be added to the GitHub story.
-
+1. The primary way to communicate design changes with the community is through the email list and discord. Any information that is relevant to the story should be added to the GitHub story.
 
 
 ### Front-end Developers (FEDs)
@@ -86,12 +79,16 @@ Our work is considered complete and can be closed when:
 ## Design Story Workflow
 
 ### Story Progress
+
+1. Stories are shared between the cross-functional team to reduce knowledge silos and information dump overhead
+    - `GUI Research` label indicates that the the story is ready for, is in, or has completed the Research phase
+    - `GUI Desgin` label indicates that the the story is ready for, is in, or has completed the Design phase
+    - `GUI FED` label indicates that the the story is ready for, is in, or has completed the Implementation phase
+
 1. Stories will be assigned and moved to the `Sprint +1` pipeline during bi-weekly sprint planning
-    - Unassigned stories in Sprint +1 can be picked up by any team member if they have completed their sprint commitment
+    - Unassigned stories in Sprint + 1 can be picked up by any team member if they have completed their sprint commitment
 
 1. Stories will be added to the `Current Sprint` pipeline when the story is being actively worked and discussed at the daily scrum
-
-1. When a `UI Research` or `UI Design` story is complete, it will be added to the `Under Review' pipeline until the stories for the next phase are created. Once that story has been created, the design story will be closed.
 
 1. `FED` stories are added to the `Under Review` pipeline when:
     - The Gerrit review has been created
@@ -102,13 +99,13 @@ Our work is considered complete and can be closed when:
 A story that cannot move forward will:
 - Be associated the blocked story in ZenHub
 - Have a`Blocked` label
-- Contain relevant information about why the story is blocked
+- Contain relevant information about why the story is blocked in the story description section
 
 ## Invision workflow
 Details for each section can be found in the [Invision usage box note](https://ibm.box.com/s/8e575omkvlao2z4em0sqem7zlnpiysjg) 
 
 ### Style Guide
-For documentation purposes, as FEDs implement updates to the BS library, they consult these screens using the Inspect feature to fulfill design updates to the products library of component
+For documentation purposes, as FEDs implement updates to the Bootstrap library, they consult these screens using the Inspect feature to fulfill design updates to the products library of component
 
 ### Usability Testing
 For testing purposes. All screens being user-tested should be added to this project so that the research team has a designated project to find each flow they are helping test. Each flow is broken out into a "section" populated with low-to-mid-fidelity screens.
