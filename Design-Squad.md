@@ -18,15 +18,15 @@
 ### General Team
 1. We work in two week sprints and scrum will be run by a different team member rotating on a sprint to sprint basis - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
 
-    | Sprint  | Scrum Owner  | Date |
-    |---------|--------------|------|
-    | ~~2020-20~~  | ~~Parishrut~~  | ~~9/30 - 10/06~~ |
-    | ~~2020-21~~  | ~~Surendra~~  | ~~10/07 - 10/20~~ |
-    | ~~2020-22~~  | ~~Derick~~  | ~~10/21 - 11/03~~ |
-    | ~~2020-23~~  | ~~Yoshie~~  | ~~11/04 - 11/17~~ |
-    | ~~2020-24~~  | ~~Dixsie~~  | ~~11/18 - 12/01~~ |
-    | ~~2020-25~~  | ~~Nicole~~  | ~~12/02 - 12/15~~ |
-    | 2020-26  | Sukanya  | 12/16 - 12/29 |
+    | Sprint number | Start Date  | End Date  | Scrum Owner |
+    |---------------|-------------|-----------|-------------|
+    | 2021-01       | 12/30/20    | 01/12/21  | Derick
+    | 2021-02       | 01/13/21    | 01/26/21  | TBD
+    | 2021-03       | 01/27/21    | 02/09/21  | TBD
+    | 2021-04       | 02/10/21    | 02/23/21  | TBD
+    | 2021-05       | 02/24/21    | 03/09/21  | TBD
+    | 2021-06       | 03/10/21    | 03/23/21  | TBD
+    | 2021-07       | 03/24/21    | 04/06/21  | TBD
 
 1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end.
 
