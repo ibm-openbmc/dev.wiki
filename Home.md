@@ -1,6 +1,6 @@
 ## Sprint Schedule
 
-### Sprint Cadence 2021
+### 2021 Sprint Cadence
 
 | Sprint number        | Start Date  | End Date  |
 |----------------------|-------------|-----------|
@@ -12,7 +12,7 @@
 | 2021-06              | 03/10/21    | 03/23/21  |
 | 2021-07              | 03/24/21    | 04/06/21  |
 
-### Sprint Cadence 2020
+### 2020 Sprint Cadence
 
 | Sprint number        | Start Date  | End Date  |
 |----------------------|-------------|-----------|
