@@ -30,7 +30,7 @@
     | 2021-07       | 03/24/21    | 04/06/21  | TBD
     | 2021-08       | 04/07/21    | 04/20/21  | TBD
     | 2021-09       | 04/21/21    | 05/04/21  | TBD
-    | 2021-10       | 05/05/21    | 05/18/21  | TBD
+    | 2021-10       | 05/05/21    | 05/18/21  | Derick
 
 1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end.
 
