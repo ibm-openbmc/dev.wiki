@@ -2,11 +2,9 @@
 * [Derick Montague](https://github.com/derick-montague) (Design & FED Lead / Front-end Developer)
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
-* [Yoshie Muranaka](https://github.com/yoshiemuranaka) (Front-end Developer) 
 * [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
-* [Surendra Neware](https://github.com/SurenNeware) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
 
 ## Expertise
