@@ -30,7 +30,7 @@
     | 2021-09       | 04/21/21    | 05/04/21  | TBD
     | 2021-10       | 05/05/21    | 05/18/21  | Derick
 
-1. Sprint planning will occur every other Tuesday from 8:00 AM - 10:00 AM Central (6:30 PM IST), the day before the sprint end.
+1. Sprint planning will occur every other Monday from 8:30 AM - 10:30 AM Central (7:00 PM IST), two days before the sprint end.
 
 1. We have a casual design team playback every week to reach alignment and create transparency in the work being completed.
 
