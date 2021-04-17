@@ -15,7 +15,7 @@
 ## Social Contract
 
 ### General Team
-1. We work in two week sprints and scrum will be run by a different team member rotating on a sprint to sprint basis - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
+1. We work in two week increments and daily stand up will be run by a different team member rotating on a sprint to sprint basis - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
 
     | Sprint number | Start Date  | End Date  | Scrum Owner |
     |---------------|-------------|-----------|-------------|
