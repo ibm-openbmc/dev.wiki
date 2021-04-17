@@ -1,5 +1,5 @@
-* [Gunnar Mills](https://github.com/gtmills) (Engineering Lead / Software Engineer)
-* [Derick Montague](https://github.com/derick-montague) (Design & FED Lead / Front-end Developer)
+* [Gunnar Mills](https://github.com/gtmills) (Engineering Lead)
+* [Derick Montague](https://github.com/derick-montague) (Design Lead)
 * [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
