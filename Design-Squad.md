@@ -46,16 +46,16 @@
     | 2021-25           | 12/01/21    | 12/14/21  | TBD
     | 2021-26           | 12/15/21    | 12/28/21  | TBD
 
-1. Sprint planning will occur every other Monday from 8:30 AM - 10:30 AM Central (7:00 PM IST), two days before the sprint end.
+1. Increment planning will occur every other Monday from 8:30 AM - 10:30 AM Central (7:00 PM IST), two days before the increment end.
 
-1. We have a casual design team playback every week to reach alignment and create transparency in the work being completed.
+1. We have a design team playback every week to reach alignment and create transparency in the work being completed.
 
-1. We will use open Slack channels that contain more team members when discussing or asking questions about the GUI to provide transparency into the GUI work to the broader team
+1. We will use open Slack channels that contain more team members when discussing or asking questions about the Web UI to provide transparency into the Web UI work to the broader team
     - Post new story kick-off announcements
     - Post any topic that would be relevant to the larger team
-    - Limit use of private team slack channel to design team only focused conversations
+    - Limit use of the squad's private slack channel to design team only focused conversations
 
-1. We will use GitHub as the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a GUI feature
+1. We will use GitHub as the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a Web UI feature
     - Internal conversation in Slack channels will be added with a short description and a link to the thread
     - Intellectual property or proprietary information will be added to a Box note, which we will provide a link to in the GitHub story, along with a short description
     - Stories need to have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies
@@ -66,7 +66,7 @@
     - Need a visual to test with users or we don't schedule the session
     - Always have an ugly wire or visual to easily convey complex problems or solutions
 
-1. The primary way to communicate design changes with the community is through the email list and discord. Any information that is relevant to the story should be added to the GitHub story.
+1. The primary way to communicate design changes with the community is through the [email list](https://lists.ozlabs.org/listinfo/openbmc) and [discord channel](https://discord.gg/SmUzMZ83). Any information that is relevant to the feature should be added to the GitHub story.
 
 
 ### Front-end Developers (FEDs)
