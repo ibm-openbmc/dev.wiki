@@ -6,6 +6,7 @@
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
+* [Sneha Patel](https://github.com/sneha787) (Front-end Developer)
 
 ## Expertise
 * Design Research
