@@ -18,8 +18,8 @@
 ### General Team
 1. We work in two week increments and daily stand up will be run by team member volunteers - [Sprint Schedule](https://github.com/ibm-openbmc/dev/wiki#sprint-schedule)
 
-    | Sprint number | Start Date  | End Date  | Scrum Owner |
-    |---------------|-------------|-----------|-------------|
+    | Sprint number | Start Date  | End Date  | Daily standup lead |
+    |---------------|-------------|-----------|---------------------|
     | ~~2021-01~~       | ~~12/30/20~~    | ~~01/12/21~~  | ~~Derick~~
     | ~~2021-02~~       | ~~01/13/21~~    | ~~01/26/21~~  | ~~TBD~~
     | ~~2021-03~~       | ~~01/27/21~~    | 0~~2/09/21~~  | ~~Nicole~~
