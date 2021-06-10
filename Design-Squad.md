@@ -70,7 +70,7 @@
 
 
 ### Front-end Developers (FEDs)
-1. We will dedicate time daily to the code review needs of their scrum team as well as to the community in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
+1. We will dedicate time daily to the code review needs of our agile squad, as well as to the community, in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
 
 1. We will discuss code review needs in daily standup to determine who will own the code review for specific stories. The story/review owner will add the code review owners to the code review list and the remaining FEDs to the CC list so that all FEDs have visibility into all the reviews, but clearly know which they are accountable for completing.
 
