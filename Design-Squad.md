@@ -1,5 +1,4 @@
 * [Derick Montague](https://github.com/derick-montague) (Design Lead)
-* [Nicole Conser](https://github.com/nicoleconser) (Design Researcher)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
