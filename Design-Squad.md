@@ -47,14 +47,14 @@
 
 1. Increment planning will occur every other Monday from 8:30 AM - 10:30 AM Central (7:00 PM IST), two days before the increment end.
 
-1. We have a design team playback every week to reach alignment and create transparency in the work being completed.
+1. We agree to have a design team playback every week to reach alignment and create transparency in the work being completed.
 
-1. We will use open Slack channels that contain more team members when discussing or asking questions about the Web UI to provide transparency into the Web UI work to the broader team
+1. We agree to use open Slack channels that contain more team members when discussing or asking questions about the Web UI to provide transparency into the Web UI work to the broader team
     - Post new story kick-off announcements
     - Post any topic that would be relevant to the larger team
     - Limit use of the squad's private slack channel to design team only focused conversations
 
-1. We will use GitHub as the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a Web UI feature
+1. We agree to use GitHub as the primary source of truth whenever possible to minimize where a team member must look to find pertinent information about a Web UI feature
     - Internal conversation in Slack channels will be added with a short description and a link to the thread
     - Intellectual property or proprietary information will be added to a Box note, which we will provide a link to in the GitHub story, along with a short description
     - Stories need to have enough information for anyone to understand the problem being solved, references to how the solution was determined and any dependencies
@@ -62,24 +62,24 @@
 ### Designers
 
 1. No visual - No meeting
-    - Need a visual to test with users or we don't schedule the session
-    - Always have an ugly wire or visual to easily convey complex problems or solutions
+    - We agree to use a visual to test with users or we don't schedule the session
+    - We agree to have an ugly wire or visual to easily convey complex problems or solutions
 
 1. The primary way to communicate design changes with the community is through the [email list](https://lists.ozlabs.org/listinfo/openbmc) and [discord channel](https://discord.gg/SmUzMZ83). Any information that is relevant to the feature should be added to the GitHub story.
 
 
 ### Front-end Developers (FEDs)
-1. We will dedicate time daily to the code review needs of our agile squad, as well as to the community, in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
+1. We agree to dedicate time daily to the code review needs of our agile squad, as well as to the community, in order to keep the code fresh and minimize merge conflicts that bottle-neck the development process.
 
-1. We will discuss code review needs in daily standup to determine who will own the code review for specific stories. The story/review owner will add the code review owners to the code review list and the remaining FEDs to the CC list so that all FEDs have visibility into all the reviews, but clearly know which they are accountable for completing.
+1. We agree to discuss code review needs in daily standup to determine who will own the code review for specific stories. The story/review owner will add the code review owners to the code review list and the remaining FEDs to the CC list so that all FEDs have visibility into all the reviews, but clearly know which they are accountable for completing.
 
-1. We will acknowledge all comments in a code review either by responding or using the `ack` or `done` checkbox to let the reviewers know the comment was considered or acted upon. 
+1. We agree to acknowledge all comments in a code review either by responding or using the `ack` or `done` checkbox to let the reviewers know the comment was considered or acted upon. 
 
-1. Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members will ask permission prior to handling any merge conflicts or pushing any changes to another developers patchset. 
+1. Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members agree to ask permission prior to handling any merge conflicts or pushing any changes to another developer's patchset. 
 
-1. When a developer from outside of IBM has requested a change to the community agreed upon design, the we will set up time to review the changes with the UX designers during the weekly casual playback to assure the UI implementation is consistent with existing/agreed upon patterns.
+1. When a developer from outside of IBM has requested a change to the community agreed upon design, the we agree to set up time to review the changes with the UX designers during the weekly casual playback to assure the UI implementation is consistent with existing/agreed upon patterns.
 
-1. We will show our work for design sign-off during the weekly playback once our story has is ready for review and moved to the under review pipeline.
+1. We agree to show our work for design sign-off during the weekly playback once our story has is ready for review and moved to the under review pipeline.
 
 
 ## Definition of Done
@@ -89,7 +89,7 @@ Our work is considered complete and can be closed when:
 
 1. A design story has a prototype that has been tested with end-users and validated with Subject Matter Experts (SME)
 
-1. The prototype has been shared with the OpenBMC community using the OpenBMC email list and as [Design Review Project story in the webui-vue repo](https://github.com/openbmc/webui-vue/projects/1)
+1. The prototype has been shared with the OpenBMC community (using the OpenBMC email list and/or Discord) and as [Design Review Project story in the webui-vue repo](https://github.com/openbmc/webui-vue/projects/1)
 
 1. A FED has coded the work and presented the finished product to the design team for sign-off
 
@@ -107,7 +107,7 @@ Our work is considered complete and can be closed when:
 1. Stories will be assigned and moved to the `Sprint +1` pipeline during bi-weekly sprint planning
     - Unassigned stories in Sprint + 1 can be picked up by any team member if they have completed their sprint commitment
 
-1. Stories will be added to the `Current Sprint` pipeline when the story is being actively worked and discussed at the daily scrum
+1. Stories are added to the `Current Sprint` pipeline when the story is being actively worked and discussed at the daily scrum
 
 1. `FED` stories are added to the `Under Review` pipeline when:
     - The Gerrit review has been created
