@@ -1,7 +1,5 @@
 * [Derick Montague](https://github.com/derick-montague) (Design Lead)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
-* [Parishrut Bhatia](https://github.com/ParishrutB) (User Experience Designer)
-* [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
 * [Dylan Burkhart](https://github.com/DBurkh) (Front-end Developer)
