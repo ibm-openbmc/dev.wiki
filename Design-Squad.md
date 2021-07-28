@@ -4,7 +4,7 @@
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
-* [Sneha Patel](https://github.com/sneha787) (Front-end Developer)
+* [Dylan Burkhart](https://github.com/DBurkh)
 
 ## Expertise
 * Design Research
@@ -29,10 +29,10 @@
     | ~~2021-09~~           | ~~04/21/21~~    | ~~05/04/21~~  | ~~Sukanya~~
     | ~~2021-10~~           | ~~05/05/21~~    | ~~05/18/21~~  | ~~Derick~~
     | ~~2021-11~~           | ~~05/19/21~~    | ~~06/01/21~~  | ~~Nicole~~
-    | ~~2021-12~~           | ~~06/02/21~~    | ~~06/15/21~~  | TBD
+    | ~~2021-12~~           | ~~06/02/21~~    | ~~06/15/21~~  | ~~TBD~~
     | ~~2021-13~~           | ~~06/16/2~~1    | ~~06/29/21~~  | ~~TBD~~
-    | ~~2021-14~~           | ~~06/30/21~~    | ~~07/13/21~~  | TBD
-    | 2021-15           | 07/14/21    | 07/27/21  | Dixsie
+    | ~~2021-14~~           | ~~06/30/21~~    | ~~07/13/21~~  | ~~TBD~~
+    | ~~2021-15~~           | ~~07/14/21~~    | ~~07/27/21~~  | ~~Dixsie~~
     | 2021-16           | 07/28/21    | 08/10/21  | TBD
     | 2021-17           | 08/11/21    | 08/24/21  | TBD
     | 2021-18           | 08/25/21    | 09/07/21  | TBD
