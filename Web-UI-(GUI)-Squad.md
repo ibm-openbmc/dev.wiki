@@ -4,11 +4,6 @@
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
 * [Dylan Burkhart](https://github.com/DBurkh) (Front-end Developer)
 
-## Expertise
-* Design Research
-* User Experience and User Interface Design
-* Front-end Development
-
 ## Social Contract
 
 ### General Team
