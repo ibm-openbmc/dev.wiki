@@ -4,7 +4,7 @@
 * [Priyanka Pillai](https://github.com/priyanka-pillai97) (User Experience Designer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
-* [Dylan Burkhart](https://github.com/DBurkh)(Software Engineer)
+* [Dylan Burkhart](https://github.com/DBurkh) (Front-end Developer)
 
 ## Expertise
 * Design Research
