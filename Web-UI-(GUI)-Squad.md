@@ -100,7 +100,7 @@ Our work is considered complete and can be closed when:
 1. Stories will be assigned and moved to the `Sprint +1` pipeline during bi-weekly sprint planning
     - Unassigned stories in Sprint + 1 can be picked up by any team member if they have completed their sprint commitment
 
-1. Stories are added to the `Current Sprint` pipeline when the story is being actively worked and discussed at the daily scrum
+1. Stories are added to the `Current Sprint` pipeline when the story is being actively worked and discussed at daily stand up
 
 1. `FED` stories are added to the `Under Review` pipeline when:
     - The Gerrit review has been created
@@ -109,7 +109,7 @@ Our work is considered complete and can be closed when:
 
 ### Blocked Stories
 A story that cannot move forward will:
-- Be associated the blocked story in ZenHub
+- Be associated with the blocked story using ZenHub
 - Have a`Blocked` label
 - Contain relevant information about why the story is blocked in the story description section
 
