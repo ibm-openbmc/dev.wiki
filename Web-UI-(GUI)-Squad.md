@@ -70,7 +70,7 @@
 
 1. Story owner (person assigned to story) is responsible for resolving merge conflicts in their code reviews. Team members agree to ask permission prior to handling any merge conflicts or pushing any changes to another developer's patchset. 
 
-1. When a developer from outside of IBM has requested a change to the community agreed upon design, the we agree to set up time to review the changes with the UX designers during the weekly casual playback to assure the UI implementation is consistent with existing/agreed upon patterns.
+1. When a developer from outside of IBM has requested a change to the community agreed upon design, we agree to set up time to review the changes with the UX designers during the weekly casual playback to assure the UI implementation is consistent with existing/agreed upon patterns.
 
 1. We agree to show our work for design sign-off during the weekly playback once our story has is ready for review and moved to the under review pipeline.
 
