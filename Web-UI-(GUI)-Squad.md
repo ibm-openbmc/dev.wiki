@@ -3,6 +3,7 @@
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
 * [Dylan Burkhart](https://github.com/DBurkh) (Front-end Developer)
+* Sneha Patel](https://github.com/sneha787) (Front-end Developer)
 
 ## Social Contract
 
