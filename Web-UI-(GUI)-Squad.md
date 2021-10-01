@@ -1,4 +1,3 @@
-* [Derick Montague](https://github.com/derick-montague) (Design Technologist)
 * [Dixsie Wolmers](https://github.com/dixsie) (Front-end Developer)
 * [Sukanya Pandey](https://github.com/Srisuk) (Front-end Developer)
 * [Sandeepa Singh](https://github.com/sandeepasingh116) (Front-end Developer)
